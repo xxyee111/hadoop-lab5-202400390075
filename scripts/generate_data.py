@@ -26,5 +26,5 @@ rng.shuffle(rows)
 out=root/'data/access.jsonl'; out.parent.mkdir(exist_ok=True)
 # Keep the original experiment's CRLF bytes identical on Windows and Linux.
 out.write_text('\n'.join(json.dumps(x,ensure_ascii=False) for x in rows)+'\n{broken json}\n'+json.dumps({'ip':'bad'})+'\n',encoding='utf-8',newline='\r\n')
-(root/'data/description.json').write_text(json.dumps({'synthetic':True,'seed':20261229,'valid_rows':len(rows),'invalid_rows':2,'users':600,'days':7},indent=2),encoding='utf-8')
+(root/'data/description.json').write_text(json.dumps({'synthetic':True,'seed':20261229,'valid_rows':len(rows),'invalid_rows':2,'users':600,'days':7},indent=2),encoding='utf-8',newline='\n')
 print(len(rows))
