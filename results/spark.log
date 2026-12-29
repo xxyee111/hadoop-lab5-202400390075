@@ -1,0 +1,82 @@
+26/12/29 22:23:46 WARN Utils: Your hostname, xxyee-VirtualBox resolves to a loopback address: 127.0.1.1; using 10.0.2.15 instead (on interface ens3)
+26/12/29 22:23:46 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/29 22:23:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/29 22:23:50 INFO SparkContext: Running Spark version 3.5.7
+26/12/29 22:23:50 INFO SparkContext: OS info Linux, 6.8.0-138-generic, amd64
+26/12/29 22:23:50 INFO SparkContext: Java version 1.8.0_512
+26/12/29 22:23:50 INFO ResourceUtils: ==============================================================
+26/12/29 22:23:50 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/29 22:23:50 INFO ResourceUtils: ==============================================================
+26/12/29 22:23:50 INFO SparkContext: Submitted application: Lab5 Website Analytics
+26/12/29 22:23:50 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/29 22:23:50 INFO ResourceProfile: Limiting resource is cpus at 1 tasks per executor
+26/12/29 22:23:50 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/29 22:23:50 INFO SecurityManager: Changing view acls to: xxyee
+26/12/29 22:23:50 INFO SecurityManager: Changing modify acls to: xxyee
+26/12/29 22:23:50 INFO SecurityManager: Changing view acls groups to: 
+26/12/29 22:23:50 INFO SecurityManager: Changing modify acls groups to: 
+26/12/29 22:23:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: xxyee; groups with view permissions: EMPTY; users with modify permissions: xxyee; groups with modify permissions: EMPTY
+26/12/29 22:23:51 INFO Utils: Successfully started service 'sparkDriver' on port 43347.
+26/12/29 22:23:51 INFO SparkEnv: Registering MapOutputTracker
+26/12/29 22:23:51 INFO SparkEnv: Registering BlockManagerMaster
+26/12/29 22:23:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/29 22:23:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/29 22:23:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/29 22:23:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-2d58b0b2-c4fb-4897-a45a-ec667b5c482e
+26/12/29 22:23:51 INFO MemoryStore: MemoryStore started with capacity 93.3 MiB
+26/12/29 22:23:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/29 22:23:52 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:18032
+26/12/29 22:23:54 INFO Configuration: resource-types.xml not found
+26/12/29 22:23:54 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/29 22:23:54 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (3072 MB per container)
+26/12/29 22:23:54 INFO Client: Will allocate AM container, with 896 MB memory including 384 MB overhead
+26/12/29 22:23:54 INFO Client: Setting up container launch context for our AM
+26/12/29 22:23:54 INFO Client: Setting up the launch environment for our AM container
+26/12/29 22:23:54 INFO Client: Preparing resources for our AM container
+26/12/29 22:23:54 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/29 22:24:06 INFO Client: Uploading resource file:/tmp/spark-b6bc2548-5dc9-42db-a8c7-3f29a4ee329c/__spark_libs__6952378618368140787.zip -> hdfs://localhost:19000/user/xxyee/.sparkStaging/application_1798554074343_0001/__spark_libs__6952378618368140787.zip
+26/12/29 22:24:14 INFO Client: Uploading resource file:/home/xxyee/lab3-run/spark-3.5.7-bin-hadoop3/python/lib/pyspark.zip -> hdfs://localhost:19000/user/xxyee/.sparkStaging/application_1798554074343_0001/pyspark.zip
+26/12/29 22:24:14 INFO Client: Uploading resource file:/home/xxyee/lab3-run/spark-3.5.7-bin-hadoop3/python/lib/py4j-0.10.9.7-src.zip -> hdfs://localhost:19000/user/xxyee/.sparkStaging/application_1798554074343_0001/py4j-0.10.9.7-src.zip
+26/12/29 22:24:15 INFO Client: Uploading resource file:/home/xxyee/lab5-run/project/src/common.py -> hdfs://localhost:19000/user/xxyee/.sparkStaging/application_1798554074343_0001/common.py
+26/12/29 22:24:16 INFO Client: Uploading resource file:/tmp/spark-b6bc2548-5dc9-42db-a8c7-3f29a4ee329c/__spark_conf__7379480476993997576.zip -> hdfs://localhost:19000/user/xxyee/.sparkStaging/application_1798554074343_0001/__spark_conf__.zip
+26/12/29 22:24:16 INFO SecurityManager: Changing view acls to: xxyee
+26/12/29 22:24:16 INFO SecurityManager: Changing modify acls to: xxyee
+26/12/29 22:24:16 INFO SecurityManager: Changing view acls groups to: 
+26/12/29 22:24:16 INFO SecurityManager: Changing modify acls groups to: 
+26/12/29 22:24:16 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: xxyee; groups with view permissions: EMPTY; users with modify permissions: xxyee; groups with modify permissions: EMPTY
+26/12/29 22:24:16 INFO Client: Submitting application application_1798554074343_0001 to ResourceManager
+26/12/29 22:24:17 INFO YarnClientImpl: Submitted application application_1798554074343_0001
+26/12/29 22:24:18 INFO Client: Application report for application_1798554074343_0001 (state: ACCEPTED)
+26/12/29 22:24:18 INFO Client: 
+	 client token: N/A
+	 diagnostics: [Tue Dec 29 22:24:17 +0800 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1798554256796
+	 final status: UNDEFINED
+	 tracking URL: http://xxyee-VirtualBox:18088/proxy/application_1798554074343_0001/
+	 user: xxyee
+26/12/29 22:24:37 INFO Client: Application report for application_1798554074343_0001 (state: RUNNING)
+26/12/29 22:24:37 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 10.0.2.15
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1798554256796
+	 final status: UNDEFINED
+	 tracking URL: http://xxyee-VirtualBox:18088/proxy/application_1798554074343_0001/
+	 user: xxyee
+26/12/29 22:24:37 INFO YarnClientSchedulerBackend: Application application_1798554074343_0001 has started running.
+26/12/29 22:24:37 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 40749.
+26/12/29 22:24:37 INFO NettyBlockTransferService: Server created on 10.0.2.15:40749
+26/12/29 22:24:37 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/29 22:24:37 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.0.2.15, 40749, None)
+26/12/29 22:24:38 INFO BlockManagerMasterEndpoint: Registering block manager 10.0.2.15:40749 with 93.3 MiB RAM, BlockManagerId(driver, 10.0.2.15, 40749, None)
+26/12/29 22:24:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.0.2.15, 40749, None)
+26/12/29 22:24:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.0.2.15, 40749, None)
+26/12/29 22:24:39 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> xxyee-VirtualBox, PROXY_URI_BASES -> http://xxyee-VirtualBox:18088/proxy/application_1798554074343_0001), /proxy/application_1798554074343_0001
+26/12/29 22:24:40 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after waiting maxRegisteredResourcesWaitingTime: 30000000000(ns)
+26/12/29 22:25:00 WARN YarnScheduler: Initial job has not accepted any resources; check your cluster UI to ensure that workers are registered and have sufficient resources
+{"summary": {"raw": 27641, "valid": 27639, "invalid": 2, "users": 600, "ips": 600, "bytes": 240632329, "success": 26250}, "runtime": {"master": "yarn", "application_id": "application_1798554074343_0001", "spark": "3.5.7", "python": "3.10.12", "partitions": 4, "seconds": 144.33596778399993}}

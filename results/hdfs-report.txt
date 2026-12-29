@@ -1,0 +1,42 @@
+Configured Capacity: 26250874880 (24.45 GB)
+Present Capacity: 6511837184 (6.06 GB)
+DFS Remaining: 6505025536 (6.06 GB)
+DFS Used: 6811648 (6.50 MB)
+DFS Used%: 0.10%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:19866 (localhost)
+Hostname: xxyee-VirtualBox
+Decommission Status : Normal
+Configured Capacity: 26250874880 (24.45 GB)
+DFS Used: 6811648 (6.50 MB)
+Non DFS Used: 18379612160 (17.12 GB)
+DFS Remaining: 6505025536 (6.06 GB)
+DFS Used%: 0.03%
+DFS Remaining%: 24.78%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Tue Dec 29 22:23:25 CST 2026
+Last Block Report: Tue Dec 29 22:21:03 CST 2026
+Num of Blocks: 87
+
+

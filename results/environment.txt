@@ -1,0 +1,28 @@
+2026-12-29T22:23:12+08:00
+Linux xxyee-VirtualBox 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+               total        used        free      shared  buff/cache   available
+Mem:            5926        1683        2471          11        1770        3988
+Swap:           2729           0        2729
+openjdk version "1.8.0_512"
+OpenJDK Runtime Environment (Zulu 8.98.0.107-CA-linux64) (build 1.8.0_512-b08)
+OpenJDK 64-Bit Server VM (Zulu 8.98.0.107-CA-linux64) (build 25.512-b08, mixed mode)
+Hadoop 3.3.6
+Source code repository https://github.com/apache/hadoop.git -r 1be78238728da9266a4f88195058f08fd012bf9c
+Compiled by ubuntu on 2023-06-18T08:22Z
+Compiled on platform linux-x86_64
+Compiled with protoc 3.7.1
+From source with checksum 5652179ad55f76cb287d9c633bb53bbd
+This command was run using /home/xxyee/lab2-20261027/hadoop-3.3.6/share/hadoop/common/hadoop-common-3.3.6.jar
+Python 3.10.12

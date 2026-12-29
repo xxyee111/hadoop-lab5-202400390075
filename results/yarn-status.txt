@@ -1,0 +1,27 @@
+2026-12-29 22:26:16,995 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:18032
+2026-12-29 22:26:17,760 INFO conf.Configuration: resource-types.xml not found
+2026-12-29 22:26:17,766 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+Application Report : 
+	Application-Id : application_1798554074343_0001
+	Application-Name : Lab5 Website Analytics
+	Application-Type : SPARK
+	User : xxyee
+	Queue : default
+	Application Priority : 0
+	Start-Time : 1798554256796
+	Finish-Time : 1798554375153
+	Progress : 100%
+	State : FINISHED
+	Final-State : SUCCEEDED
+	Tracking-URL : N/A
+	RPC Port : -1
+	AM Host : 10.0.2.15
+	Aggregate Resource Allocation : 268613 MB-seconds, 299 vcore-seconds
+	Aggregate Resource Preempted : 0 MB-seconds, 0 vcore-seconds
+	Log Aggregation Status : DISABLED
+	Diagnostics : 
+	Unmanaged Application : false
+	Application Node Label Expression : <Not set>
+	AM container Node Label Expression : <DEFAULT_PARTITION>
+	TimeoutType : LIFETIME	ExpiryTime : UNLIMITED	RemainingTime : -1seconds
+

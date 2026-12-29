@@ -1,0 +1,1 @@
+{"passed": true, "checks": 20, "coverage": ["timezone", "malformed input", "bounds", "duplicates", "rules", "exclusion", "fallback", "minimum count"]}
