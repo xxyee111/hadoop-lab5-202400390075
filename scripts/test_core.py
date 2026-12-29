@@ -13,5 +13,6 @@ rules=rules_from_counts({'a':40,'b':30},{('a','b'):25},100)
 assert len(rules)==2 and rules[0]['lift']>1
 assert recommend(rules,['a'],['a','b','c'])==['b','c']
 assert recommend([],['a'],['a','b','c'])==['b','c']
+assert recommend(rules,[],['a','b','c'])==['a','b','c']
 assert rules_from_counts({'a':40,'b':30},{('a','b'):19},100)==[]
 print(json.dumps({'passed':True,'checks':20,'coverage':['timezone','malformed input','bounds','duplicates','rules','exclusion','fallback','minimum count']}))
